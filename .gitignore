@@ -1,0 +1,19 @@
+# 忽略 Vivado 自动生成文件
+.runs/
+.cache/
+.sim/
+.ip/
+*.log
+*.jou
+*.tmp
+*.bak
+
+# 忽略第三方工具生成的文件
+build/
+output/
+
+# 保留必要文件
+!.srcs/
+!.xpr
+!constraints/
+!scripts/
